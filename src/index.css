@@ -1,0 +1,105 @@
+/* ---------- צבעים וגופנים ---------- */
+:root {
+  --accent: #c8102e;
+  --accent-light: #ff5a5f;
+  --ink: #0d0d0d;
+  --paper: #f5f0e8;
+  --surface: #1a1a1a;
+  --slot: #2a2a2a;
+  --muted: #d9d2c7;
+  --slot-text: #bdb6ac;
+
+  --font-title: 'Karantina', sans-serif;
+  --font-body: 'Heebo', sans-serif;
+}
+
+/* ---------- בסיס ---------- */
+body {
+  margin: 0;
+  background: var(--ink);
+}
+
+/* ---------- אזור תוכן ממורכז ---------- */
+.wrap {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding-inline: 24px;
+}
+
+/* ---------- כותרת מקטע ---------- */
+.section-title {
+  margin: 0;
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: clamp(56px, 6.12vw, 88px);
+  line-height: 0.88;
+}
+
+.text-accent {
+  color: var(--accent-light);
+}
+
+/* ---------- רקע נקודות קומיקס ---------- */
+.halftone {
+  background-color: var(--accent);
+  background-image: radial-gradient(rgba(13, 13, 13, 0.22) 1.6px, transparent 1.8px);
+  background-size: 12px 12px;
+}
+
+/* ---------- קישורים וכפתורים ---------- */
+:where(.site a) {
+  color: var(--paper);
+}
+
+:where(.site a:hover) {
+  color: #fff;
+}
+
+:where(.site a:focus-visible) {
+  outline: 4px solid var(--paper);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* ---------- דלג לתוכן ---------- */
+.skip-link {
+  position: absolute;
+  top: -60px;
+  right: 16px;
+  z-index: 10;
+  padding: 10px 18px;
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+/* ---------- כפתורים ---------- */
+.btn-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 3px solid var(--paper);
+  border-radius: 999px;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.btn-accent {
+  background: var(--accent);
+  color: var(--paper);
+}
+
+.btn-paper {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.btn-ink {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}

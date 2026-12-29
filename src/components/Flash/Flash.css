@@ -1,0 +1,55 @@
+.flash {
+  border-block: 4px solid var(--ink);
+}
+
+.flash-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  padding-block: clamp(64px, 6.7vw, 96px);
+}
+
+.flash-head {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 640px;
+}
+
+.flash .section-title {
+  color: var(--ink);
+}
+
+.flash-head p {
+  margin: 0;
+  font-size: 19px;
+}
+
+.flash-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.flash-card {
+  display: flex;
+  flex: 1 1 250px;
+  flex-direction: column;
+  gap: 12px;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 4px solid var(--ink);
+  background: var(--ink);
+  box-shadow: 8px 8px 0 var(--paper);
+}
+
+.flash-picture {
+  aspect-ratio: 1 / 1;
+}
+
+.flash-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-weight: 900;
+}

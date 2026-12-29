@@ -1,0 +1,10 @@
+.picture-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  object-fit: cover;
+  background: var(--slot);
+  color: var(--slot-text);
+  font-size: 14px;
+}

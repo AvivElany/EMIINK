@@ -1,0 +1,54 @@
+.gallery-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  padding-block: clamp(64px, 6.7vw, 96px);
+}
+
+.gallery-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.gallery-more {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px;
+  border: 4px solid var(--accent);
+  background: var(--accent);
+}
+
+/* ---------- צורות האריחים ---------- */
+.gallery-grid .tile {
+  flex: 1 1 260px;
+  width: auto;
+  min-width: 0;
+  background: var(--surface);
+}
+
+.gallery-grid .tile-feature {
+  flex: 2 1 480px;
+  aspect-ratio: 16 / 10;
+}
+
+.gallery-grid .tile-portrait {
+  aspect-ratio: 4 / 5;
+}
+
+.gallery-grid .tile-square {
+  aspect-ratio: 1 / 1;
+}
+
+.gallery-grid .tile-banner {
+  flex: 2 1 480px;
+  aspect-ratio: 21 / 8;
+}

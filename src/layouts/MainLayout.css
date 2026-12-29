@@ -1,0 +1,10 @@
+.site {
+  position: relative;
+  overflow-x: hidden;
+  min-height: 100vh;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.6;
+}

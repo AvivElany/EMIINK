@@ -1,0 +1,49 @@
+.legal-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.legal-title {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.legal-title h1 {
+  margin: 0;
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.legal-title p {
+  margin: 0;
+  color: #a39b90;
+  font-size: 15px;
+}
+
+.legal-section h2 {
+  margin: 0;
+  color: #c9a86a;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.legal-section p,
+.legal-section ul {
+  margin: 0;
+  color: #cfc8be;
+}
+
+.legal-section ul {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-inline-start: 22px;
+}
+
+.legal-section ul.compact {
+  gap: 0;
+}

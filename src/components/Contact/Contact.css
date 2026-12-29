@@ -1,0 +1,79 @@
+.contact {
+  border-top: 4px solid var(--accent);
+  background-color: var(--ink);
+  background-image: radial-gradient(rgba(200, 16, 46, 0.35) 1.6px, transparent 1.8px);
+  background-size: 12px 12px;
+}
+
+.contact-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding-block: clamp(64px, 7.2vw, 104px);
+  text-align: center;
+}
+
+/* ---------- פיצוץ קומיקס ---------- */
+.burst {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 44px 64px;
+}
+
+.burst svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.burst polygon {
+  fill: var(--accent);
+  stroke: var(--paper);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+
+.burst h2 {
+  position: relative;
+  margin: 0;
+  color: var(--paper);
+  font-family: var(--font-title);
+  font-size: clamp(64px, 6.67vw, 96px);
+  font-weight: 700;
+  line-height: 0.88;
+  -webkit-text-stroke: 2px var(--ink);
+  paint-order: stroke fill;
+}
+
+.contact-lead {
+  max-width: 560px;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.contact-actions a {
+  padding: 17px 32px;
+}
+
+.contact-instagram {
+  box-shadow: 4px 4px 0 var(--accent);
+}
+
+.contact-address {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 16px;
+}

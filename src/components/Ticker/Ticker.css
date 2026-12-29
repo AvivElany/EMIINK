@@ -1,0 +1,11 @@
+.ticker {
+  overflow: hidden;
+  padding: 12px 0;
+  border-bottom: 4px solid var(--accent);
+  background: var(--ink);
+  font-family: var(--font-title);
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}

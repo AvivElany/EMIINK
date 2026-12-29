@@ -1,0 +1,85 @@
+.legal {
+  position: relative;
+  overflow-x: hidden;
+  min-height: 100vh;
+  background: #0e0d0c;
+  color: #ede8e1;
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+:where(.legal a) {
+  color: #c9a86a;
+}
+
+:where(.legal a:hover) {
+  color: #e2c68e;
+}
+
+:where(.legal a:focus-visible) {
+  outline: 3px solid #f2d9a6;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.legal-header {
+  border-bottom: 1px solid #262320;
+}
+
+.legal-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 20px 24px;
+}
+
+.legal-logo {
+  color: #ede8e1;
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 28px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.legal-logo span {
+  color: #c9a86a;
+}
+
+.legal-back {
+  font-size: 16px;
+}
+
+.legal-main {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 64px 24px 96px;
+}
+
+.legal-footer {
+  border-top: 1px solid #262320;
+}
+
+.legal-footer .legal-bar {
+  gap: 12px;
+  padding-block: 28px;
+  color: #a39b90;
+  font-size: 14px;
+}
+
+.legal-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.legal-footer nav a {
+  color: #cfc8be;
+}

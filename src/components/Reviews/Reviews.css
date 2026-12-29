@@ -1,0 +1,51 @@
+.reviews-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+  padding-block: clamp(64px, 7.2vw, 104px) clamp(64px, 6.7vw, 96px);
+}
+
+.reviews-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.review {
+  display: flex;
+  flex: 1 1 300px;
+  flex-direction: column;
+  gap: 22px;
+  margin: 0;
+}
+
+/* ---------- בועת דיבור ---------- */
+.review blockquote {
+  position: relative;
+  margin: 0;
+  padding: 24px 26px;
+  border: 3px solid var(--ink);
+  border-radius: 28px;
+  background: var(--paper);
+  box-shadow: 6px 6px 0 var(--accent);
+  color: var(--ink);
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+.bubble-tail {
+  position: absolute;
+  right: 44px;
+  bottom: -20px;
+  width: 28px;
+  height: 28px;
+  border-bottom: 3px solid var(--ink);
+  border-left: 3px solid var(--ink);
+  background: var(--paper);
+  transform: skewY(-35deg);
+}
+
+.review figcaption {
+  padding-right: 28px;
+  font-weight: 900;
+}
