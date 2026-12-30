@@ -1,3 +1,5 @@
+import { motion } from 'motion/react'
+import { slideIn } from '../../hooks/slideIn.ts'
 import { aboutPicture, aboutText, facts } from '../../data/content.ts'
 import PictureSlot from '../PictureSlot/PictureSlot.tsx'
 import './About.css'
@@ -6,11 +8,11 @@ export default function About() {
   return (
     <section id="about">
       <div className="wrap about-inner">
-        <div className="about-art">
+        <motion.div className="about-art" {...slideIn(1)}>
           <div className="about-frame">
             <PictureSlot className="about-picture" {...aboutPicture} />
           </div>
-        </div>
+        </motion.div>
 
         <div className="about-copy">
           <p className="about-tag">סיפור המקור</p>

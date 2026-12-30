@@ -1,3 +1,5 @@
+import { motion } from 'motion/react'
+import { slideIn } from '../../hooks/slideIn.ts'
 import { flashDesigns } from '../../data/content.ts'
 import PictureSlot from '../PictureSlot/PictureSlot.tsx'
 import './Flash.css'
@@ -12,14 +14,14 @@ export default function Flash() {
         </div>
 
         <div className="flash-list">
-          {flashDesigns.map(({ name, price, tilt, ...picture }) => (
-            <article key={picture.label} className="flash-card" style={{ transform: `rotate(${tilt}deg)` }}>
+          {flashDesigns.map(({ name, price, tilt, ...picture }, index) => (
+            <motion.article key={picture.label} className="flash-card" style={{ rotate: tilt }} {...slideIn(index)}>
               <PictureSlot className="flash-picture" {...picture} />
               <div className="flash-info">
                 <span>{name}</span>
                 <span>{price} ₪</span>
               </div>
-            </article>
+            </motion.article>
           ))}
         </div>
       </div>

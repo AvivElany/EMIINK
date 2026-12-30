@@ -1,3 +1,5 @@
+import { motion } from 'motion/react'
+import { slideIn } from '../../hooks/slideIn.ts'
 import { contact } from '../../config.ts'
 import { heroCaption, heroPicture } from '../../data/content.ts'
 import PictureSlot from '../PictureSlot/PictureSlot.tsx'
@@ -30,12 +32,12 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="hero-art">
+        <motion.div className="hero-art" {...slideIn(0)}>
           <div className="hero-frame">
             <PictureSlot className="hero-picture" {...heroPicture} />
             <p className="hero-caption">{heroCaption}</p>
           </div>
-        </div>
+        </motion.div>
       </div>
     </section>
   )

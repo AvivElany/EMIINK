@@ -19,8 +19,8 @@ export default function Gallery() {
         </div>
 
         <div className="gallery-grid">
-          {gallery.map(({ shape, ...picture }) => (
-            <PictureSlot key={picture.label} className={`tile tile-${shape}`} {...picture} />
+          {gallery.map(({ shape, ...picture }, index) => (
+            <PictureSlot key={picture.label} className={`tile tile-${shape}`} slide={index} {...picture} />
           ))}
         </div>
       </div>
