@@ -15,9 +15,9 @@ export default function Home() {
     <>
       <Hero />
       <Ticker />
-      <Gallery />
       <Flash />
       <About />
+      <Gallery />
       <Process />
       <Reviews />
       <Contact />

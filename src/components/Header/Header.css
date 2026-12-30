@@ -37,3 +37,107 @@
   padding: 11px 22px;
   font-size: 16px;
 }
+
+.header-toggle {
+  display: none;
+}
+
+/* ---------- מובייל ---------- */
+@media (max-width: 800px) {
+  .header-bar {
+    gap: 10px;
+  }
+
+  .logo {
+    margin-inline-end: auto;
+    font-size: 38px;
+  }
+
+  .header-cta {
+    order: 1;
+    padding: 9px 16px;
+    font-size: 15px;
+  }
+
+  /* כפתור המבורגר */
+  .header-toggle {
+    order: 2;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 3px solid var(--paper);
+    border-radius: 50%;
+    background: transparent;
+    color: var(--paper);
+    cursor: pointer;
+  }
+
+  .header-toggle:focus-visible {
+    outline: 4px solid var(--paper);
+    outline-offset: 3px;
+  }
+
+  .header-toggle-icon,
+  .header-toggle-icon::before,
+  .header-toggle-icon::after {
+    width: 18px;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+  }
+
+  .header-toggle-icon {
+    position: relative;
+  }
+
+  .header-toggle-icon::before,
+  .header-toggle-icon::after {
+    content: '';
+    position: absolute;
+    left: 0;
+  }
+
+  .header-toggle-icon::before {
+    top: -6px;
+  }
+
+  .header-toggle-icon::after {
+    top: 6px;
+  }
+
+  /* מצב פתוח - איקס */
+  .header-toggle[aria-expanded='true'] .header-toggle-icon {
+    background: transparent;
+  }
+
+  .header-toggle[aria-expanded='true'] .header-toggle-icon::before {
+    top: 0;
+    transform: rotate(45deg);
+  }
+
+  .header-toggle[aria-expanded='true'] .header-toggle-icon::after {
+    top: 0;
+    transform: rotate(-45deg);
+  }
+
+  /* התפריט הנפתח */
+  .header-nav {
+    order: 3;
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    gap: 0;
+    font-size: 18px;
+  }
+
+  .header-nav.is-open {
+    display: flex;
+  }
+
+  .header-nav a {
+    padding-block: 12px;
+    border-top: 1px solid var(--slot);
+  }
+}

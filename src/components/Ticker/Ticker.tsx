@@ -1,18 +1,25 @@
 import { tickerWords } from '../../data/content.ts'
 import './Ticker.css'
 
-// המילים חוזרות כדי למלא את כל רוחב המסך
-const words = [...tickerWords, ...tickerWords.slice(0, 4)]
+// המילים חוזרות כדי שכל קבוצה תהיה רחבה יותר מהמסך
+const words = [...tickerWords, ...tickerWords, ...tickerWords]
 
 export default function Ticker() {
   return (
     <div className="ticker" aria-hidden="true">
-      {words.map((word, index) => (
-        <span key={index}>
-          {index > 0 && <span className="text-accent"> ✦ </span>}
-          {word}
-        </span>
-      ))}
+      <div className="ticker-track">
+        {/* שתי קבוצות זהות ליצירת לולאה ללא תפר */}
+        {[0, 1].map((group) => (
+          <div key={group} className="ticker-group">
+            {words.map((word, index) => (
+              <span key={index}>
+                {word}
+                <span className="ticker-star text-accent">✦</span>
+              </span>
+            ))}
+          </div>
+        ))}
+      </div>
     </div>
   )
 }

@@ -9,3 +9,43 @@
   line-height: 1;
   white-space: nowrap;
 }
+
+/* ---------- תנועה משמאל לימין ---------- */
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker-move 40s linear infinite;
+}
+
+/* כיוון שמאל-לימין למסלול, כדי שההזזה תהיה צפויה */
+.ticker {
+  direction: ltr;
+}
+
+.ticker-group {
+  display: flex;
+  direction: rtl;
+}
+
+.ticker-star {
+  margin-inline: 14px;
+}
+
+.ticker:hover .ticker-track {
+  animation-play-state: paused;
+}
+
+@keyframes ticker-move {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+  }
+}
