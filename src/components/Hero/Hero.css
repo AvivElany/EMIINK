@@ -31,15 +31,11 @@
 
 .hero h1 {
   margin: 0;
-  color: var(--ink);
+  color: var(--paper);
   font-family: var(--font-title);
   font-size: clamp(64px, 8.06vw, 116px);
   font-weight: 700;
   line-height: 0.88;
-}
-
-.hero h1 span {
-  color: var(--paper);
   -webkit-text-stroke: 3px var(--ink);
   paint-order: stroke fill;
 }

@@ -22,13 +22,13 @@ export const aboutPicture: Picture = { label: 'תמונה שלה בסטודיו'
 
 // ---------- גלריה ----------
 export const gallery: GalleryItem[] = [
-  { label: 'קעקוע 1', shape: 'feature' },
-  { label: 'קעקוע 2', shape: 'portrait' },
-  { label: 'קעקוע 3', shape: 'square' },
-  { label: 'קעקוע 4', shape: 'square' },
-  { label: 'קעקוע 5', shape: 'square' },
-  { label: 'קעקוע 6', shape: 'portrait' },
-  { label: 'קעקוע 7', shape: 'banner' },
+  { label: 'קעקוע 1', shape: 'feature', src: '' },
+  { label: 'קעקוע 2', shape: 'portrait', src: '' },
+  { label: 'קעקוע 3', shape: 'square', src: '' },
+  { label: 'קעקוע 4', shape: 'square', src: '' },
+  { label: 'קעקוע 5', shape: 'square', src: '' },
+  { label: 'קעקוע 6', shape: 'portrait', src: '' },
+  { label: 'קעקוע 7', shape: 'banner', src: '' },
 ]
 
 // ---------- פלאשים ----------

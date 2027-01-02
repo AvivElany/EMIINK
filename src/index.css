@@ -1,7 +1,7 @@
 /* ---------- צבעים וגופנים ---------- */
 :root {
   --accent: #8B1A1A ;
-  --accent-light: #8B2323 ;
+  --accent-light: #E05252;
   --ink: #0d0d0d;
   --paper: #f5f0e8;
   --surface: #1a1a1a;
@@ -11,6 +11,17 @@
 
   --font-title: 'Karantina', sans-serif;
   --font-body: 'Heebo', sans-serif;
+
+  /* עקומות תנועה */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+/* ---------- גלילה חלקה לעוגנים ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 /* ---------- בסיס ---------- */
@@ -86,6 +97,11 @@ body {
   border-radius: 999px;
   font-weight: 900;
   text-decoration: none;
+  transition: transform 160ms var(--ease-out);
+}
+
+.btn-pill:active {
+  transform: scale(0.97);
 }
 
 .btn-accent {

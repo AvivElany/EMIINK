@@ -20,3 +20,20 @@ export const contact = {
   instagramHandle: `@${instagramUser || 'emiink'}`,
   address: '[כתובת הסטודיו]',
 }
+
+// ---------- פרטים משפטיים (הצהרת נגישות ומדיניות פרטיות) ----------
+// שדה ריק מוצג באתר כ-[סוגריים]. למלא הכול לפני שהאתר עולה לאוויר.
+const fill = (value: string, placeholder: string) => value || `[${placeholder}]`
+
+export const legal = {
+  updated: '2 בינואר 2027',
+  businessName: fill('', 'שם מלא / שם העסק'),
+  businessId: fill('', 'מספר עוסק'),
+  businessAddress: fill('', 'כתובת העסק'),
+  contactName: fill('', 'שם איש/ת הקשר'),
+  email: fill('', 'כתובת מייל'),
+  phone: whatsappNumber ? whatsappNumber.replace(/^972(\d{2})(\d{3})(\d{4})$/, '0$1-$2-$3') : '[טלפון]',
+  hosting: fill('', 'שם ספק האחסון'),
+  retention: fill('', 'תקופת השמירה, למשל שנה מהתור האחרון'),
+  studioAccess: fill('', 'נגישות הסטודיו: חניה נגישה, כניסה ללא מדרגות, שירותים נגישים, או מה שלא קיים'),
+}

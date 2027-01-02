@@ -47,3 +47,18 @@
 .legal-section ul.compact {
   gap: 0;
 }
+
+.legal-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #cfc8be;
+  font-size: 15px;
+}
+
+.legal-table th,
+.legal-table td {
+  padding: 8px 10px;
+  border: 1px solid #4a453f;
+  text-align: start;
+  vertical-align: top;
+}

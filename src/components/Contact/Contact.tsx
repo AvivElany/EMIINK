@@ -1,3 +1,5 @@
+import { motion } from 'motion/react'
+import { Link } from 'react-router'
 import { contact } from '../../config.ts'
 import './Contact.css'
 
@@ -8,7 +10,14 @@ export default function Contact() {
   return (
     <section id="contact" className="contact">
       <div className="wrap contact-inner">
-        <div className="burst">
+        {/* "פופ" חד-פעמי כשהפיצוץ מגיע למסך */}
+        <motion.div
+          className="burst"
+          initial={{ opacity: 0, scale: 0.95 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true, amount: 0.5 }}
+          transition={{ type: 'spring', duration: 0.5, bounce: 0.3 }}
+        >
           <svg viewBox="0 0 200 120" preserveAspectRatio="none" aria-hidden="true">
             <polygon points={burstPoints} vectorEffect="non-scaling-stroke" />
           </svg>
@@ -17,7 +26,7 @@ export default function Contact() {
             <br />
             מקעקעים??!
           </h2>
-        </div>
+        </motion.div>
 
         <p className="contact-lead">שלחו הודעה עם הדמות או הרעיון, ונקבע ייעוץ. מבטיחה לענות מהר.</p>
 
@@ -39,6 +48,11 @@ export default function Contact() {
             </span>
           </a>
         </div>
+
+        {/* הודעה לפי סעיף 11 לחוק הגנת הפרטיות */}
+        <p className="contact-privacy">
+          הפנייה היא מרצונך בלבד. הפרטים שיישלחו ישמשו למענה, לעיצוב ולתיאום תור. <Link to="/privacy">מדיניות הפרטיות</Link>
+        </p>
 
         <p className="contact-address">{contact.address}, אזור רחובות · בתיאום מראש</p>
       </div>

@@ -11,7 +11,9 @@
 }
 
 .process .section-title {
-  color: var(--ink);
+  color: var(--paper);
+  -webkit-text-stroke: 3px var(--ink);
+  paint-order: stroke fill;
 }
 
 .process-list {

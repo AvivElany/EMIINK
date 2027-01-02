@@ -20,7 +20,9 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 44px 64px;
+  padding: 44px clamp(28px, 10vw, 64px);
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .burst svg {
@@ -70,6 +72,13 @@
 
 .contact-instagram {
   box-shadow: 4px 4px 0 var(--accent);
+}
+
+.contact-privacy {
+  max-width: 520px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
 }
 
 .contact-address {

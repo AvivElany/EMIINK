@@ -1,13 +1,20 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { navLinks } from '../../data/content.ts'
 import './Header.css'
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
   const closeMenu = () => setMenuOpen(false)
+  const toggleRef = useRef<HTMLButtonElement>(null)
+
+  const handleEscape = (key: string) => {
+    if (key !== 'Escape' || !menuOpen) return
+    closeMenu()
+    toggleRef.current?.focus()
+  }
 
   return (
-    <header className="header" onKeyDown={(e) => e.key === 'Escape' && closeMenu()}>
+    <header className="header" onKeyDown={(e) => handleEscape(e.key)}>
       <div className="wrap header-bar">
         <a href="#top" className="logo" aria-label="Emiink – חזרה לראש הדף" onClick={closeMenu}>
           EMI<span className="text-accent">INK</span>
@@ -16,6 +23,7 @@ export default function Header() {
         <button
           type="button"
           className="header-toggle"
+          ref={toggleRef}
           aria-label="תפריט"
           aria-expanded={menuOpen}
           aria-controls="header-nav"

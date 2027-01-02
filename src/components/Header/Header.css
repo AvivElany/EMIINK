@@ -72,6 +72,11 @@
     background: transparent;
     color: var(--paper);
     cursor: pointer;
+    transition: transform 160ms var(--ease-out);
+  }
+
+  .header-toggle:active {
+    transform: scale(0.97);
   }
 
   .header-toggle:focus-visible {
@@ -90,21 +95,24 @@
 
   .header-toggle-icon {
     position: relative;
+    transition: background-color 150ms ease;
   }
 
   .header-toggle-icon::before,
   .header-toggle-icon::after {
     content: '';
     position: absolute;
+    top: 0;
     left: 0;
+    transition: transform 200ms var(--ease-in-out);
   }
 
   .header-toggle-icon::before {
-    top: -6px;
+    transform: translateY(-6px);
   }
 
   .header-toggle-icon::after {
-    top: 6px;
+    transform: translateY(6px);
   }
 
   /* מצב פתוח - איקס */
@@ -113,12 +121,10 @@
   }
 
   .header-toggle[aria-expanded='true'] .header-toggle-icon::before {
-    top: 0;
     transform: rotate(45deg);
   }
 
   .header-toggle[aria-expanded='true'] .header-toggle-icon::after {
-    top: 0;
     transform: rotate(-45deg);
   }
 
@@ -132,12 +138,37 @@
     font-size: 18px;
   }
 
+  /* אנימציה בפתיחה בלבד: סגירה מיידית, כדי שהגלילה לעוגן תנחת במקום הנכון */
   .header-nav.is-open {
     display: flex;
+    transition:
+      opacity 200ms var(--ease-out),
+      transform 200ms var(--ease-out);
+  }
+
+  @starting-style {
+    .header-nav.is-open {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
   }
 
   .header-nav a {
     padding-block: 12px;
     border-top: 1px solid var(--slot);
+  }
+}
+
+/* ---------- הפחתת תנועה: שקיפות בלבד ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .header-toggle-icon::before,
+  .header-toggle-icon::after {
+    transition: none;
+  }
+
+  @starting-style {
+    .header-nav.is-open {
+      transform: none;
+    }
   }
 }
